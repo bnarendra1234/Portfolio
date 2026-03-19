@@ -1,0 +1,187 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 15, 23, 42;
+  --background-end-rgb: 15, 23, 42;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-start-rgb));
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Better typography hierarchy */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+p {
+  line-height: 1.6;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* Gradient text - Cyan */
+.gradient-text {
+  background: linear-gradient(135deg, #0ea5e9 0%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Gradient text - Rainbow */
+.gradient-text-rainbow {
+  background: linear-gradient(135deg, #0ea5e9 0%, #8b5cf6 25%, #ec4899 50%, #f97316 75%, #eab308 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Gradient text - Vibrant */
+.gradient-text-vibrant {
+  background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 50%, #8b5cf6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Clean card design */
+.card-clean {
+  background: rgba(30, 41, 59, 0.5);
+  border: 1px solid rgba(14, 165, 233, 0.1);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.card-clean:hover {
+  border-color: rgba(14, 165, 233, 0.3);
+  background: rgba(30, 41, 59, 0.7);
+}
+
+/* Colorful card design - Gradient borders */
+.card-colorful {
+  background: rgba(30, 41, 59, 0.4);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  border-image: linear-gradient(135deg, #0ea5e9, #8b5cf6, #ec4899) 1;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.card-colorful:hover {
+  background: rgba(30, 41, 59, 0.6);
+  box-shadow: 0 0 20px rgba(14, 165, 233, 0.2);
+}
+
+/* Card hover effect - subtle */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  border-color: rgba(14, 165, 233, 0.3);
+}
+
+/* Glow effect - subtle */
+.glow {
+  box-shadow: 0 0 15px rgba(14, 165, 233, 0.15);
+}
+
+/* Section padding with better spacing */
+.section-padding {
+  padding: 6rem 1rem;
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 4rem 1rem;
+  }
+}
+
+/* Section title underline */
+.section-title-underline {
+  width: 16px;
+  height: 3px;
+  background: linear-gradient(135deg, #0ea5e9 0%, #38bdf8 100%);
+  border-radius: 2px;
+}
+
+/* Clean button styles */
+.btn-primary {
+  @apply px-6 py-2.5 bg-primary-500 text-white rounded-lg font-medium hover:bg-primary-600 transition-all duration-300;
+}
+
+.btn-secondary {
+  @apply px-6 py-2.5 bg-transparent border border-gray-600 text-white rounded-lg font-medium hover:border-primary-500 hover:bg-primary-500/10 transition-all duration-300;
+}
+
+.btn-tertiary {
+  @apply px-6 py-2.5 text-primary-400 hover:text-primary-300 transition-colors duration-300;
+}
+
+/* Colorful gradient backgrounds */
+.bg-gradient-cyan {
+  background: linear-gradient(135deg, rgba(6, 182, 212, 0.1) 0%, rgba(14, 165, 233, 0.1) 100%);
+}
+
+.bg-gradient-purple {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(168, 85, 247, 0.1) 100%);
+}
+
+.bg-gradient-pink {
+  background: linear-gradient(135deg, rgba(236, 72, 153, 0.1) 0%, rgba(244, 114, 182, 0.1) 100%);
+}
+
+.bg-gradient-multi {
+  background: linear-gradient(135deg, rgba(14, 165, 233, 0.15) 0%, rgba(139, 92, 246, 0.15) 50%, rgba(236, 72, 153, 0.15) 100%);
+}
+
+/* Accent colors for highlights */
+.accent-cyan { color: #06b6d4; }
+.accent-purple { color: #8b5cf6; }
+.accent-pink { color: #ec4899; }
+.accent-orange { color: #f97316; }
+
+/* Made with Bob */
