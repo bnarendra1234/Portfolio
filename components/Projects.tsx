@@ -148,20 +148,21 @@ const Projects = () => {
                       </ul>
                     </div>
 
-                  {/* Technologies */}
-                  <div className="flex flex-wrap gap-1.5 mt-auto">
-                    {project.technologies.map((tech, i) => (
-                      <span
-                        key={i}
-                        className="px-2 py-0.5 bg-primary-500/10 text-primary-400 rounded text-xs border border-primary-500/20"
-                      >
-                        {tech}
-                      </span>
-                    ))}
+                    {/* Technologies */}
+                    <div className="flex flex-wrap gap-1.5 mt-auto">
+                      {project.technologies.map((tech, i) => (
+                        <span
+                          key={i}
+                          className="px-2 py-0.5 bg-primary-500/10 text-primary-400 rounded text-xs border border-primary-500/20"
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
                   </div>
-                </div>
-              </motion.div>
-            ))}
+                </motion.div>
+              )
+            })}
           </div>
 
           {/* View More Button */}
