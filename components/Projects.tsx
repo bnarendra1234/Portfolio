@@ -173,7 +173,7 @@ const Projects = () => {
             className="text-center mt-12"
           >
             <a
-              href="https://github.com/narendrabareddy"
+              href="https://github.com/bnarendra1234"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-8 py-3 bg-transparent text-primary-400 rounded-lg font-medium border-2 border-primary-500 hover:bg-primary-500 hover:text-white transition-colors"
